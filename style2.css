@@ -1,0 +1,39 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+table {
+    margin: 20px auto;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 15px; 
+}
+
+
+.blue{
+    color:black;
+    background-color: lightskyblue
+    
+}
+.gr{
+    color:black;
+    background-color: green;
+}
+.yellow{
+    color: black;
+    background-color: yellow;
+}
+.green{
+    color:black;
+    background-color:lightgreen;
+}
+.red{
+    color:black;
+    background-color: red;
+}
